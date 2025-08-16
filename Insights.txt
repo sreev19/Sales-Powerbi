@@ -1,0 +1,28 @@
+Insights
+Payment Mode:
+COD: 43%
+Online: 35%
+Cards: 22%
+Regional Sales:
+West: 33%
+East: 29%
+Central: 22%
+South: 16%
+Customer Segments:
+Consumer: 48%
+Corporate: 33%
+Home Office: 19%
+Shipping Modes:
+Standard Class: $0.91M
+Second Class: $0.31M
+First Class: $0.24M
+Same Day: $0.10M
+Sales by Category:
+Office Supplies: $0.64M
+Technology: $0.47M
+Furniture: $0.45M
+Top Sub-Categories:
+Phones: $0.20M
+Chairs: $0.18M
+Binders: $0.17M
+Storage: $0.15M
